@@ -3,3 +3,4 @@ XAMI-MIMIC
 *.gz
 mimic-eye
 *.z01
+.DS_Store
